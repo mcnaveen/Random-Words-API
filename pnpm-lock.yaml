@@ -35,7 +35,7 @@ dependencies:
 
 devDependencies:
   all-contributors-cli:
-    specifier: ^6.20.0
+    specifier: ^6.26.1
     version: 6.26.1
   gacp:
     specifier: ^3.0.3
@@ -203,6 +203,7 @@ packages:
   /all-contributors-cli@6.26.1:
     resolution: {integrity: sha512-Ymgo3FJACRBEd1eE653FD1J/+uD0kqpUNYfr9zNC1Qby0LgbhDBzB3EF6uvkAbYpycStkk41J+0oo37Lc02yEw==}
     engines: {node: '>=4'}
+    deprecated: This package has been renamed to @all-contributors/cli. Please replace your current usage with the new package to continue receiving updates.
     hasBin: true
     dependencies:
       '@babel/runtime': 7.25.4
